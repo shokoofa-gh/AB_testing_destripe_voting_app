@@ -1,0 +1,255 @@
+{
+  "total_votes": 93,
+  "by_sigma": [
+    {
+      "key": "128/64",
+      "wins": 16,
+      "ties": 0,
+      "losses": 10,
+      "total": 26,
+      "win_rate": 61.5
+    },
+    {
+      "key": "128/256",
+      "wins": 15,
+      "ties": 4,
+      "losses": 10,
+      "total": 29,
+      "win_rate": 51.7
+    },
+    {
+      "key": "256/64",
+      "wins": 14,
+      "ties": 2,
+      "losses": 12,
+      "total": 28,
+      "win_rate": 50.0
+    },
+    {
+      "key": "64/128",
+      "wins": 12,
+      "ties": 0,
+      "losses": 13,
+      "total": 25,
+      "win_rate": 48.0
+    },
+    {
+      "key": "256/0",
+      "wins": 11,
+      "ties": 1,
+      "losses": 12,
+      "total": 24,
+      "win_rate": 45.8
+    },
+    {
+      "key": "256/128",
+      "wins": 11,
+      "ties": 3,
+      "losses": 13,
+      "total": 27,
+      "win_rate": 40.7
+    },
+    {
+      "key": "64/256",
+      "wins": 9,
+      "ties": 0,
+      "losses": 18,
+      "total": 27,
+      "win_rate": 33.3
+    }
+  ],
+  "by_threshold": [
+    {
+      "key": "pct 40",
+      "wins": 15,
+      "ties": 0,
+      "losses": 4,
+      "total": 19,
+      "win_rate": 78.9
+    },
+    {
+      "key": "pct 52",
+      "wins": 12,
+      "ties": 3,
+      "losses": 3,
+      "total": 18,
+      "win_rate": 66.7
+    },
+    {
+      "key": "pct 64",
+      "wins": 11,
+      "ties": 0,
+      "losses": 9,
+      "total": 20,
+      "win_rate": 55.0
+    },
+    {
+      "key": "pct 46",
+      "wins": 8,
+      "ties": 1,
+      "losses": 9,
+      "total": 18,
+      "win_rate": 44.4
+    },
+    {
+      "key": "pct 28",
+      "wins": 10,
+      "ties": 0,
+      "losses": 13,
+      "total": 23,
+      "win_rate": 43.5
+    },
+    {
+      "key": "pct 34",
+      "wins": 10,
+      "ties": 1,
+      "losses": 13,
+      "total": 24,
+      "win_rate": 41.7
+    },
+    {
+      "key": "pct 58",
+      "wins": 9,
+      "ties": 0,
+      "losses": 15,
+      "total": 24,
+      "win_rate": 37.5
+    },
+    {
+      "key": "pct 22",
+      "wins": 8,
+      "ties": 1,
+      "losses": 13,
+      "total": 22,
+      "win_rate": 36.4
+    },
+    {
+      "key": "pct 16",
+      "wins": 5,
+      "ties": 4,
+      "losses": 9,
+      "total": 18,
+      "win_rate": 27.8
+    }
+  ],
+  "by_sample": [
+    {
+      "sample": "SiMo_NeuN",
+      "A": 13,
+      "B": 11,
+      "tie": 1
+    },
+    {
+      "sample": "KaMo_nuc_stain",
+      "A": 18,
+      "B": 3,
+      "tie": 2
+    },
+    {
+      "sample": "MiYo_YFP",
+      "A": 10,
+      "B": 8,
+      "tie": 0
+    },
+    {
+      "sample": "WeZh_NeuN",
+      "A": 8,
+      "B": 5,
+      "tie": 2
+    },
+    {
+      "sample": "ElSc_AF",
+      "A": 7,
+      "B": 5,
+      "tie": 0
+    }
+  ],
+  "tile_champions": {
+    "by_sigma": [
+      {
+        "key": "128/64",
+        "tiles": 16,
+        "pct": 18.4
+      },
+      {
+        "key": "128/256",
+        "tiles": 15,
+        "pct": 17.2
+      },
+      {
+        "key": "256/64",
+        "tiles": 13,
+        "pct": 14.9
+      },
+      {
+        "key": "64/128",
+        "tiles": 12,
+        "pct": 13.8
+      },
+      {
+        "key": "256/0",
+        "tiles": 11,
+        "pct": 12.6
+      },
+      {
+        "key": "256/128",
+        "tiles": 11,
+        "pct": 12.6
+      },
+      {
+        "key": "64/256",
+        "tiles": 9,
+        "pct": 10.3
+      }
+    ],
+    "by_threshold": [
+      {
+        "key": "pct 40",
+        "tiles": 15,
+        "pct": 17.2
+      },
+      {
+        "key": "pct 52",
+        "tiles": 12,
+        "pct": 13.8
+      },
+      {
+        "key": "pct 64",
+        "tiles": 11,
+        "pct": 12.6
+      },
+      {
+        "key": "pct 34",
+        "tiles": 10,
+        "pct": 11.5
+      },
+      {
+        "key": "pct 28",
+        "tiles": 10,
+        "pct": 11.5
+      },
+      {
+        "key": "pct 58",
+        "tiles": 9,
+        "pct": 10.3
+      },
+      {
+        "key": "pct 46",
+        "tiles": 8,
+        "pct": 9.2
+      },
+      {
+        "key": "pct 22",
+        "tiles": 7,
+        "pct": 8.0
+      },
+      {
+        "key": "pct 16",
+        "tiles": 5,
+        "pct": 5.7
+      }
+    ],
+    "total_tiles": 87
+  },
+  "updated_at": "2026-06-23T18:58:11.449543+00:00"
+}
